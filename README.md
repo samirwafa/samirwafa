@@ -5,8 +5,8 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 
 ## ⚠️ Vulnerability Management Projects
 
-- **[Vulnerability Management Program Implementation](https://github.com/samirwafa/vulnerability-management-program/tree/main)**
-- **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/samirwafa/programmatic-vulnerability-remediations)**
+-  **[Vulnerability Management Program Implementation](https://github.com/samirwafa/vulnerability-management-program/tree/main)**
+-  **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/samirwafa/programmatic-vulnerability-remediations)**
 
 ## 🚨 Threat Hunting and Security Operations
 
